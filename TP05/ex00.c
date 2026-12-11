@@ -1,13 +1,13 @@
-int ft_iterative_factorial(int nbre)
+int ft_iterative_factorial(int nbr)
 {
     int result = 1;
 
-    if (nbre < 0)
+    if (nbr < 0)
         return 0;
-    while (nbre > 1)
+    while (nbr > 1)
     {
-        result *= nbre;
-        nbre--;
+        result *= nbr;
+        nbr--;
     }
     return result;
 }
