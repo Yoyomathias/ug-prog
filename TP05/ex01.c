@@ -1,12 +1,12 @@
-int ft_recursive_factorial(int nbre)
+int ft_recursive_factorial(int nbr)
 {
-    int i = nbre;
+    int i = nbr;
     int recursive = 1;
 
-    if (nbre < 0)
+    if (nbr < 0)
         return 0;
 
-    if (nbre <= 1)
+    if (nbr <= 1)
         return 1;
 
     if (i > 1)
